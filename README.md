@@ -1,6 +1,6 @@
 # Hi 👋
 
-**Data Platform Architect & Builder**
+**Data & AI Platform Architect & Builder**
 
 I design and build solutions that solve problems of today and of distant foreseeable future. 
 With 15+ years across enterprise engineering and open source, my work combines hands-on implementation with platform strategy, governance, and reliability.
